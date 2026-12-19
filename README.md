@@ -134,22 +134,13 @@
 <div align="center">
   <img
     height="175"
-    src="https://github-readme-stats.vercel.app/api?username=yat1j&show_icons=true&bg_color=0D0D0F&title_color=D4AF37&text_color=F2ECE1&icon_color=C1121F&border_color=2A2A30&hide_border=false"
+    src="https://github-readme-stats.vercel.app/api?username=yat1j&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D0D0F&title_color=D4AF37&text_color=F2ECE1&icon_color=C1121F&border_color=2A2A30&hide_border=false"
     alt="GitHub Stats"
   />
   <img
     height="175"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=yat1j&layout=compact&bg_color=0D0D0F&title_color=D4AF37&text_color=F2ECE1&border_color=2A2A30"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=yat1j&layout=compact&langs_count=8&bg_color=0D0D0F&title_color=D4AF37&text_color=F2ECE1&border_color=2A2A30"
     alt="Top Languages"
-  />
-</div>
-
-<br/>
-
-<div align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=yat1j&background=0D0D0F&ring=C1121F&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=F2ECE1&currStreakNum=F2ECE1&sideNums=F2ECE1&dates=8A8A93&border=2A2A30"
-    alt="GitHub Streak"
   />
 </div>
 
