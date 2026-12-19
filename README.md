@@ -10,7 +10,7 @@
 <!-- Animated Terminal Typing Header -->
 <a href="https://github.com/yat1j">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=D4AF37&center=true&vCenter=true&width=720&lines=yatin@dev:~$+whoami;AI+%26+ML+Undergrad+%7C+Systems+%26+Full-Stack+Builder;Python+%E2%80%A2+C%2B%2B+%E2%80%A2+TypeScript+%E2%80%A2+FastAPI;Shipping+BASINSHIFT+%E2%80%A2+Threadback+%E2%80%A2+Carbonline+%E2%80%A2+TRACE"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=D4AF37&center=true&vCenter=true&width=720&lines=yatin@dev:~$+whoami;C%2B%2B+%E2%80%A2+AI+%26+ML+%E2%80%A2+Full-Stack+Developer;B.E.+AI+%26+ML+%40+BMSIT%26M%2C+Bengaluru"
     alt="Typing SVG"
   />
 </a>
@@ -35,15 +35,15 @@
 ### `// system_spec`
 
 ```text
-         /\                 yatin@yat1j
-        /  \                ──────────────────────────────────────────────────────
-       / /\ \               Role      ::  B.E. AI & ML @ BMSIT&M, Bengaluru (CGPA 9.0)
-      / ____ \              Focus     ::  Applied ML • Systems • Full-Stack Products
-     /_/    \_\             Core      ::  Python • C++ • JavaScript • TypeScript • SQL
-   ==============           Building  ::  BASINSHIFT • Threadback • Carbonline • TRACE
-    [SYS.ONLINE]            Hardware  ::  ESP32-CAM • Arduino • Sensors & Servo Control
-                            Research  ::  ICSISE 2026 Paper Presenter • 1x Hackathon Winner
-                            Status    ::  Turning prototypes into production ⚡
+   \ \        / /           yatin@yat1j
+    \ \      / /            ──────────────────────────────────────────────────────────
+     \ \    / /             Role      ::  B.E. AI & ML @ BMSIT&M, Bengaluru (CGPA 9.0)
+      \ \  / /              Focus     ::  C++ • Applied AI & ML • Full-Stack Systems
+       \ \/ /               Core      ::  C++ • TypeScript • JavaScript • Python • SQL
+        \  /                Web/API   ::  React • Next.js • Node.js • FastAPI
+         ||                 Hardware  ::  ESP32-CAM • Arduino • Sensors & Servo Control
+         ||                 Research  ::  ICSISE 2026 Paper Presenter • 1x Hackathon Winner
+    [SYS.ONLINE]            LinkedIn  ::  https://www.linkedin.com/in/yatin-arora-3300b03b9/
 ```
 
 <br/>
@@ -102,16 +102,16 @@
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-0D0D0F?style=flat-square&logo=python&logoColor=D4AF37)
 ![C++](https://img.shields.io/badge/C++-0D0D0F?style=flat-square&logo=cplusplus&logoColor=D4AF37)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D0D0F?style=flat-square&logo=javascript&logoColor=D4AF37)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0D0D0F?style=flat-square&logo=typescript&logoColor=D4AF37)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0D0D0F?style=flat-square&logo=scikitlearn&logoColor=C1121F)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D0D0F?style=flat-square&logo=fastapi&logoColor=D4AF37)
-<br/>
+![JavaScript](https://img.shields.io/badge/JavaScript-0D0D0F?style=flat-square&logo=javascript&logoColor=D4AF37)
 ![React](https://img.shields.io/badge/React-0D0D0F?style=flat-square&logo=react&logoColor=C1121F)
 ![Next.js](https://img.shields.io/badge/Next.js-0D0D0F?style=flat-square&logo=nextdotjs&logoColor=F2ECE1)
 ![Node.js](https://img.shields.io/badge/Node.js-0D0D0F?style=flat-square&logo=nodedotjs&logoColor=D4AF37)
+![FastAPI](https://img.shields.io/badge/FastAPI-0D0D0F?style=flat-square&logo=fastapi&logoColor=D4AF37)
+<br/>
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0D0D0F?style=flat-square&logo=scikitlearn&logoColor=C1121F)
+![Python](https://img.shields.io/badge/Python-0D0D0F?style=flat-square&logo=python&logoColor=D4AF37)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-0D0D0F?style=flat-square&logo=tailwindcss&logoColor=D4AF37)
 ![Arduino](https://img.shields.io/badge/Arduino-0D0D0F?style=flat-square&logo=arduino&logoColor=D4AF37)
 ![Supabase](https://img.shields.io/badge/Supabase-0D0D0F?style=flat-square&logo=supabase&logoColor=C1121F)
@@ -121,7 +121,7 @@
 <br/>
 
 <img
-  src="https://skillicons.dev/icons?i=py,cpp,js,ts,react,nextjs,nodejs,fastapi,html,css,tailwind,sklearn,git,github,docker,vercel,supabase,arduino&theme=dark&perline=9"
+  src="https://skillicons.dev/icons?i=cpp,ts,js,react,nextjs,nodejs,fastapi,sklearn,py,tailwind,html,css,git,github,docker,vercel,supabase,arduino&theme=dark&perline=9"
   alt="Tech Stack Icons"
 />
 
@@ -176,9 +176,9 @@
 
 <br/>
 
-<!-- Torii Horizon Footer Banner -->
+<!-- Obsidian Horizon Footer Banner -->
 <div align="center">
-  <img src="./assets/footer-banner.jpg" alt="Torii Gate Horizon" width="100%" />
+  <img src="./assets/footer-banner.jpg" alt="Obsidian Horizon" width="100%" />
   <br/>
-  <sub><code>&lt;/&gt;</code> crafted in obsidian, crimson &amp; gold · <code>yat1j</code> · exit 0</sub>
+  <sub><code>&lt;/&gt;</code> crafted in obsidian, crimson &amp; gold · <code>yat1j</code> · <a href="https://www.linkedin.com/in/yatin-arora-3300b03b9/">LinkedIn</a> · exit 0</sub>
 </div>
